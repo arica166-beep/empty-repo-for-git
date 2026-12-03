@@ -20,12 +20,12 @@
     "intro": "什麼都要嫌一下的挑剔熟客",
     "budget": 60,
     "wants": ["玉米鍋貼", "紅茶"],
-    "hates": "韭菜鍋貼",
+    "hates": "酸辣湯",
     "days": [2, 4, 5],
     "count": 7,
     "lines": {
       "bought": "哼，這價格還算有點良心。",
-      "hated_on_menu": "整間店都是韭菜味，我不進去了。",
+      "hated_on_menu": "有酸辣湯？臭死了，拒吃！",
       "not_on_menu": "連玉米鍋貼都沒有，開什麼店？",
       "sold_out": "我專程來的，你跟我說沒了？",
       "too_expensive": "這價錢？我回去就給一顆星！"
