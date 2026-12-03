@@ -1,1 +1,50 @@
-[]
+[
+  {
+    "name": "爆肝工程師",
+    "intro": "改完 bug 才下班的工程師",
+    "budget": 120,
+    "wants": ["招牌鍋貼", "酸辣湯"],
+    "hates": null,
+    "days": [1, 2, 3, 4, 5],
+    "count": 8,
+    "lines": {
+      "bought": "熱鍋貼下肚，今天的 bug 都原諒了。",
+      "hated_on_menu": "今天的菜單跟我的程式一樣難懂。",
+      "not_on_menu": "沒有招牌鍋貼？這是嚴重錯誤。",
+      "sold_out": "賣完了？我加班的意義在哪……",
+      "too_expensive": "這價格比我的加班費還高。"
+    }
+  },
+  {
+    "name": "嫌東嫌西大叔",
+    "intro": "什麼都要嫌一下的挑剔熟客",
+    "budget": 60,
+    "wants": ["玉米鍋貼", "紅茶"],
+    "hates": "韭菜鍋貼",
+    "days": [2, 4, 5],
+    "count": 7,
+    "lines": {
+      "bought": "哼，這價格還算有點良心。",
+      "hated_on_menu": "整間店都是韭菜味，我不進去了。",
+      "not_on_menu": "連玉米鍋貼都沒有，開什麼店？",
+      "sold_out": "我專程來的，你跟我說沒了？",
+      "too_expensive": "這價錢？我回去就給一顆星！"
+    }
+  },
+  {
+    "name": "夜跑大學生",
+    "intro": "跑完五公里只想補水的學生",
+    "budget": 45,
+    "wants": ["豆漿", "紅茶"],
+    "hates": null,
+    "days": [1, 3, 5],
+    "count": 6,
+    "lines": {
+      "bought": "冰豆漿下肚，明天還能再跑！",
+      "hated_on_menu": "這個味道……我還是去別家吧。",
+      "not_on_menu": "沒有豆漿？那我喝水就好。",
+      "sold_out": "賣完了？我跑太慢了啦。",
+      "too_expensive": "一杯飲料這麼貴，喝不起。"
+    }
+  }
+]
