@@ -11,5 +11,18 @@ import { MIN_STARS, MAX_STARS } from '../config.js';
 //   unsatisfied  不滿的客人數
 // 回傳：打烊後的新星等
 export function updateStars({ stars, satisfied, neutral, unsatisfied }) {
-  return stars;
+  const total = satisfied + neutral + unsatisfied;
+  if (total === 0) return stars;
+
+  // 用整數比較百分比，避免小數誤差：satisfied / total >= 75%  ⇔  satisfied * 100 >= 75 * total
+  const satPct = (pct) => satisfied * 100 >= pct * total;
+  const unsatPct = (pct) => unsatisfied * 100 >= pct * total;
+
+  let change = 0;
+  if (satPct(75)) change = 1;
+  else if (satPct(60)) change = 0.5;
+  else if (!satPct(15) || unsatPct(40)) change = -1;
+  else if (!satPct(30) || unsatPct(25)) change = -0.5;
+
+  return Math.min(MAX_STARS, Math.max(MIN_STARS, stars + change));
 }
